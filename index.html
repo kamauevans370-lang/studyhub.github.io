@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-wrap">
+    <nav class="top-nav">
+      <div class="brand">StudyHub</div>
+      <div class="nav-links">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="login-btn">Login</button>
+    </nav>
+
+    <main class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Learn smarter, not harder</span>
+        <h1>Organise homework, track goals, and stay focused.</h1>
+        <p>StudyHub helps students plan tasks, manage deadlines, and build better study habits with a clean and mobile-friendly dashboard.</p>
+        <div class="hero-actions">
+          <button class="primary-btn">Get Started</button>
+          <button class="secondary-btn">Learn More</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card visual-card--top">
+          <p>Weekly planner</p>
+          <span>Stay on track with deadlines</span>
+        </div>
+        <div class="visual-card visual-card--middle">
+          <p>Focus mode</p>
+          <span>Block distractions and stay productive</span>
+        </div>
+        <div class="visual-card visual-card--bottom">
+          <p>Progress tracker</p>
+          <span>Celebrate your study streak</span>
+        </div>
+      </div>
+    </main>
+
+    <section id="dashboard" class="dashboard">
+      <div class="dashboard-card">
+        <div class="dashboard-header">
+          <div>
+            <span class="eyebrow">Your tasks</span>
+            <h1>Dashboard</h1>
+            <p class="dashboard-subtitle">Save your study list in the browser and return with your tasks ready to go.</p>
+          </div>
+        </div>
+        <form id="taskForm" class="task-form">
+          <input id="taskInput" type="text" placeholder="Add a new task" aria-label="Add a new task" required>
+          <button type="submit" class="primary-btn">Add Task</button>
+        </form>
+        <div class="dashboard-actions">
+          <button type="button" class="secondary-btn" id="clearCompleted">Clear completed</button>
+        </div>
+        <ul class="dashboard-list" id="taskList" aria-live="polite">
+          <li class="dashboard-item">Math Homework <button type="button" class="task-remove" aria-label="Remove Math Homework">×</button></li>
+          <li class="dashboard-item">English Essay <button type="button" class="task-remove" aria-label="Remove English Essay">×</button></li>
+          <li class="dashboard-item">Science Revision <button type="button" class="task-remove" aria-label="Remove Science Revision">×</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Built for busy students</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Plan faster</h3>
+          <p>Create homework schedules in seconds and prioritize what matters most.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Track progress</h3>
+          <p>Monitor your study time and celebrate every milestone along the way.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Stay motivated</h3>
+          <p>Use reminders, streaks, and helpful prompts to keep your momentum alive.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>Everything you need in one place</h2>
+        <p>StudyHub brings clarity to busy schedules with a simple, intuitive dashboard for assignments, habits, and personal goals.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div>
+        <h2>Ready to get started?</h2>
+        <p>Join StudyHub and make your study routine more effective today.</p>
+      </div>
+      <button class="primary-btn">Start Now</button>
+    </section>
+  </div>
+
+  <div class="modal-overlay hidden" id="authModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authTitle" tabindex="-1">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close auth dialog">×</button>
+      <div class="modal-tabs">
+        <button type="button" class="tab-button active" data-target="loginPanel">Login</button>
+        <button type="button" class="tab-button" data-target="signupPanel">Sign Up</button>
+      </div>
+      <div class="modal-panel active" id="loginPanel">
+        <h2 id="authTitle">Welcome back</h2>
+        <p>Sign in to continue to StudyHub.</p>
+        <form>
+          <label>
+            Email address
+            <input type="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Password
+            <input type="password" placeholder="Enter password" required>
+          </label>
+          <button type="button" class="primary-btn">Login</button>
+        </form>
+      </div>
+      <div class="modal-panel" id="signupPanel">
+        <h2>Create your account</h2>
+        <p>Get started with personalised study planning.</p>
+        <form>
+          <label>
+            Full name
+            <input type="text" placeholder="Your name" required>
+          </label>
+          <label>
+            Email address
+            <input type="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Password
+            <input type="password" placeholder="Choose a password" required>
+          </label>
+          <button type="button" class="primary-btn">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
